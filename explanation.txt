@@ -1,0 +1,16 @@
+
+Faster R-CNN is an object detection model that improves over Fast R-CNN by introducing a Region Proposal Network (RPN).
+
+Steps:
+1. The input image is passed through a CNN backbone (e.g., ResNet) to extract feature maps.
+2. The RPN generates region proposals (possible object locations).
+3. RoI Pooling converts regions into fixed-size feature maps.
+4. These are passed to fully connected layers.
+5. The model outputs:
+   - Class labels
+   - Bounding box coordinates
+
+Advantages:
+- Faster than previous R-CNN versions
+- End-to-end training
+- High accuracy in object detection task

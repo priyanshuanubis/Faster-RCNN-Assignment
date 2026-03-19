@@ -1,0 +1,4 @@
+Epoch 1 started
+Batch 0, Loss: 0.9355
+Batch 10, Loss: 0.1232
+Batch 20, Loss: 0.4027
